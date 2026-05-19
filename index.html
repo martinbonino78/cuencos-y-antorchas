@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manual Técnico: Iluminación Medieval Casera</title>
+    <style>
+        :root {
+            --bg-color: #1a1a1a;
+            --panel-bg: #2d2d2d;
+            --accent-color: #d4a373;
+            --text-color: #f4f1de;
+            --text-muted: #b5b2a9;
+            --border-color: #3f3f3f;
+            --danger-color: #e63946;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Georgia', serif; }
+        body { background-color: var(--bg-color); color: var(--text-color); padding: 20px; }
+        .container { max-width: 850px; margin: 0 auto; }
+        header { text-align: center; padding: 40px 0; border-bottom: 2px solid var(--accent-color); margin-bottom: 30px; background-color: #222; border-radius: 8px 8px 0 0; }
+        header h1 { color: var(--accent-color); font-size: 2.3rem; text-transform: uppercase; letter-spacing: 2px; }
+        header p { color: var(--text-muted); font-style: italic; margin-top: 5px; }
+        .nav-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 25px; border-bottom: 1px solid var(--border-color); padding-bottom: 15px; }
+        .tab-btn { background-color: var(--panel-bg); color: var(--text-color); border: 1px solid var(--border-color); padding: 12px 18px; cursor: pointer; font-weight: bold; border-radius: 4px; transition: all 0.2s ease; font-size: 0.95rem; }
+        .tab-btn:hover { border-color: var(--accent-color); background-color: #383838; }
+        .tab-btn.active { background-color: var(--accent-color); color: var(--bg-color); border-color: var(--accent-color); }
+        .tab-content { display: none; background-color: var(--panel-bg); padding: 30px; border-radius: 8px; box-shadow: 0 4px 15px rgba(0,0,0,0.5); }
+        .tab-content.active { display: block; }
+        h2 { color: var(--accent-color); margin-bottom: 20px; border-bottom: 1px solid var(--border-color); padding-bottom: 10px; font-size: 1.6rem; }
+        h3 { margin: 25px 0 10px 0; color: #f2cc8f; font-size: 1.2rem; }
+        ul, ol { margin-left: 25px; margin-bottom: 20px; }
+        li { margin-bottom: 10px; font-size: 1rem; line-height: 1.6; }
+        strong { color: #f2cc8f; }
+        .danger-box { background-color: rgba(230, 57, 70, 0.1); border-left: 5px solid var(--danger-color); padding: 20px; margin-top: 25px; border-radius: 0 5px 5px 0; }
+        .danger-box h3 { color: var(--danger-color); margin-top: 0; }
+        .grid-calculo { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; margin-top: 20px; }
+        .card { background-color: rgba(0, 0, 0, 0.2); padding: 20px; border-radius: 6px; border: 1px solid var(--border-color); }
+        @media (max-width: 600px) { .nav-tabs { flex-direction: column; } .tab-btn { width: 100%; text-align: center; } }
+    </style>
+</head>
+<body>
+<div class="container">
+    <header>
+        <h1>MANUAL DE ILUMINACIÓN MEDIEVAL</h1>
+        <p>Sistema Profesional de Autoconsulta Técnica y Seguridad</p>
+    </header>
+    <nav class="nav-tabs">
+        <button class="tab-btn active" onclick="openTab(event, 'maderas')">1. Envejecido de Madera</button>
+        <button class="tab-btn" onclick="openTab(event, 'antorchas')">2. Antorchas de Pie</button>
+        <button class="tab-btn" onclick="openTab(event, 'cuencos')">3. Cuencos de Fuego</button>
+        <button class="tab-btn" onclick="openTab(event, 'calculo')">4. Cálculo de Materiales</button>
+        <button class="tab-btn" onclick="openTab(event, 'seguridad')" style="border-color: var(--danger-color);">⚠️ Seguridad Básica</button>
+    </nav>
+    <div id="maderas" class="tab-content active">
+        <h2>🪵 Técnica de Envejecido de Madera (Shou Sugi Ban)</h2>
+        <p>Método tradicional de carbonización superficial para otorgar a los mangos de las antorchas un aspecto envejecido por los siglos, protegiéndolos a la vez de la descomposición.</p>
+        <h3>🛠️ Materiales y Herramientas Necesarias</h3>
+        <ul>
+            <li>Postes de madera elegidos (Pino verde, eucalipto o sauce).</li>
+            <li>Soplete de gas portátil o un lecho de brasas de carbón muy calientes.</li>
+            <li>Cepillo de cerdas de alambre de acero rígido.</li>
+            <li>Trapo de algodón humedecido y aceite de cocina usado (filtrado).</li>
+        </ul>
+        <h3>📐 Procedimiento de Ejecución Paso a Paso</h3>
+        <ol>
+            <li><strong>Carbonizado Inicial:</strong> Encendé el soplete y recorré el poste de forma continua. La superficie debe tornarse completamente negra y tiznada. Asegurate de no quemar el núcleo estructural.</li>
+            <li><strong>Cepillado Mecánico:</strong> Raspá el poste longitudinalmente con el cepillo de alambre siguiendo siempre la dirección de la veta. El carbón blando volará y quedarán expuestas las líneas duras de la madera en relieve.</li>
+            <li><strong>Saneamiento:</strong> Limpiá todo el polvo negro superficial frotando con el trapo húmedo.</li>
+            <li><strong>Nutrición y Sellado:</strong> Embebé un paño seco en el aceite y aplicalo enérgicamente. Esto otorga el tono oscuro satinado definitivo y sella los poros contra el agua.</li>
+        </ol>
+    </div>
+    <div id="antorchas" class="tab-content">
+        <h2>🔦 La Antorcha Medieval de Larga Duración</h2>
+        <p>Diseño automatizado basado en el principio de goteo interno por gravedad combinando sebo animal y cera.</p>
+        <h3>📦 Elementos Estructurales</h3>
+        <ul>
+            <li><strong>Mango:</strong> Poste previamente tratado con la técnica de envejecido (1.20 m de largo).</li>
+            <li><strong>Mecha:</strong> 3 metros de arpillera (yute) o algodón 100% en tiras de 8 cm de ancho. (Prohibido telas sintéticas).</li>
+            <li><strong>Combustible Central:</strong> 300g de grasa vacuna (sebo) mezclada con 200g de cera de parafina por unidad.</li>
+            <li><strong>Amarre:</strong> 1.5 metros de alambre de fardo o hierro blando maleable.</li>
+            <li><strong>Protección:</strong> 1 lata de conserva limpia (arvejas o tomates).</li>
+            <li><strong>Iniciador:</strong> 100 ml de aceite de cocina usado filtrado.</li>
+        </ul>
+        <h3>🛠️ Construcción y Ensamble</h3>
+        <ol>
+            <li><strong>Muescas de Fijación:</strong> Tallá hendiduras en forma de anillos en los primeros 20 cm superiores del mango para evitar deslizamientos de la tela.</li>
+            <li><strong>Montaje del Escudo:</strong> Agujereá el fondo de la lata de conserva, pasala por el mango y fijala con un clavo 25 cm por debajo de la punta superior. Recolectará el excedente derretido.</li>
+            <li><strong>Preparación Química:</strong> Fundí a baño maría el sebo con la cera. Sumergí la mitad de las tiras de tela hasta que queden pastosas al enfriarse.</li>
+            <li><strong>Bobinado Compacto:</strong> Enrollá las tiras pastosas armando capas bien apretadas sobre el mango. Sellá el exterior envolviendo las tiras secas restantes. El ajuste debe ser extremo para limitar la entrada de oxígeno.</li>
+            <li><strong>Costura con Alambre:</strong> Envolvé el alambre en espiral (vueltas cada 2 cm) prensando el cabezal con una pinza. Ocultá los extremos filosos.</li>
+        </ol>
+    </div>
+    <div id="cuencos" class="tab-content">
+        <h2>🥣 Cuenco de Fuego Seguro (Estilo Altar de Sobremesa)</h2>
+        <p>Ideal para iluminación perimetral estática sobre muros, mesas o demarcación de senderos sin riesgo de caídas.</p>
+        <h3>📦 Elementos Requeridos</h3>
+        <ul>
+            <li><strong>Contenedor Exterior:</strong> Maceta de barro cocido o terracota sin esmaltar (20 a 30 cm de diámetro).</li>
+            <li><strong>Núcleo Quemador:</strong> 1 lata chata de aluminio (tipo atún).</li>
+            <li><strong>Mecha Central:</strong> Cartón corrugado marrón estándar (sin tintas ni plásticos).</li>
+            <li><strong>Aislación Térmica:</strong> Arena de obra seca o piedras de río (canto rodado).</li>
+            <li><strong>Combustible:</strong> 500g de cera de parafina pura (velas derretidas).</li>
+        </ul>
+        <h3>🛠️ Construcción y Ensamble</h3>
+        <ol>
+            <li><strong>Dimensionamiento de Mecha:</strong> Cortá tiras de cartón corrugado que coincidan con la altura exacta de la lata de atún.</li>
+            <li><strong>Efecto Chimenea:</strong> Enrollá las tiras de cartón de forma concéntrica (en espiral) hasta llenar la lata. Los alvéolos o canales del cartón deben quedar apuntando verticalmente hacia arriba.</li>
+            <li><strong>Saturación de Parafina:</strong> Verté la parafina líquida derretida lentamente sobre el cartón. El material lo absorberá. Rellená hasta el borde superior de la lata y dejá secar por 1 hora.</li>
+            <li><strong>Montaje con Blindaje:</strong> Colocá una base de 3 cm de arena o piedras dentro del cuenco de terracota. Apoyá la lata de atún en el centro y rellená los laterales con el resto de la arena. Esto evitará fisuras mecánicas en el barro por el calor extremo.</li>
+        </ol>
+    </div>
+    <div id="calculo" class="tab-content">
+        <h2>📋 Planificación y Compra Total (Lote: 6 Cuencos + 8 Antorchas)</h2>
+        <p>Distribución de insumos exactos para optimizar la compra sin desperdicios.</p>
+        <div class="grid-calculo">
+            <div class="card">
+                <h3>🪵 Hardwares y Soportes</h3>
+                <ul>
+                    <li>8 Postes de madera verde (1.20 metros).</li>
+                    <li>6 Macetas de terracota (20-30 cm).</li>
+                    <li>8 Latas de conservas estándar.</li>
+                    <li>6 Latas chatas (tipo atún).</li>
+                </ul>
+            </div>
+            <div class="card">
+                <h3>🧪 Combustibles Totales</h3>
+                <ul>
+                    <li><strong>2.4 Kilogramos</strong> de Grasa Vacuna (Sebo).</li>
+                    <li><strong>4.6 Kilogramos</strong> de Parafina Sólida.</li>
+                    <li>1 Litro de aceite de cocina usado.</li>
+                    <li>1 Botella de alcohol medicinal.</li>
+                </ul>
+            </div>
+            <div class="card">
+                <h3>🧵 Textiles y Amarres</h3>
+                <ul>
+                    <li>24 Metros lineales de tiras de arpillera/algodón (8 cm ancho).</li>
+                    <li>6 a 8 Cajas de cartón corrugado grandes.</li>
+                    <li>12 Metros de alambre de fardo de hierro blando.</li>
+                    <li>3 Baldes de arena seca o piedras de río.</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+    <div id="seguridad" class="tab-content">
+        <h2>🚀 Puesta en Marcha y Protocolos de Seguridad Obligatorios</h2>
+        <h3>🔥 Operación de Encendido Eficiente</h3>
+        <ul>
+            <li><strong>Para las Antorchas:</strong> Rociá los 3 cm superiores de la punta con el aceite usado. Aplicá fuego directo por 15 segundos sostenidos con un soplete o encendedor largo. El calor licuará el núcleo iniciando la automatización.</li>
+            <li><strong>Para los Cuencos:</strong> Añadí unas pocas gotas de alcohol de farmacia sobre el centro de la espiral de cartón y encendé. Generará una llama chata, ancha y resistente a ráfagas de viento.</li>
+        </ul>
+        <div class="danger-box">
+            <h3>⚠️ PROTOCOLO DE EXTREMA EMERGENCIA (FUEGOS CLASE B)</h3>
+            <p><strong>PROHIBICIÓN ABSOLUTA DE USO DE AGUA:</strong> Al operar con base de grasas animales y ceras líquidas calientes, arrojar un balde de agua causará una vaporización instantánea explosiva, proyectando fuego líquido a varios metros a la redonda.</p>
+            <br>
+            <p><strong>Método de Extinción Correcto:</strong></p>
+            <ul>
+                <li><strong>Antorchas:</strong> Introducí de cabeza el extremo encendido dentro de un balde con <strong>arena seca o tierra</strong> para ahogar el oxígeno.</li>
+                <li><strong>Cuencos:</strong> Tapá el contenedor con una placa de metal plana (como una fuente de horno) de forma brusca para cortar la combustión de inmediato.</li>
+            </ul>
+        </div>
+    </div>
+</div>
+<script>
+    function openTab(evt, tabName) {
+        var i, tabcontent, tablinks;
+        tabcontent = document.getElementsByClassName("tab-content");
+        for (i = 0; i < tabcontent.length; i++) { tabcontent[i].style.display = "none"; }
+        tablinks = document.getElementsByClassName("tab-btn");
+        for (i = 0; i < tablinks.length; i++) { tablinks[i].className = tablinks[i].className.replace(" active", ""); }
+        document.getElementById(tabName).style.display = "block";
+        evt.currentTarget.className += " active";
+    }
+</script>
+</body>
+</html>
